@@ -1,0 +1,17 @@
+.nav-tabs,
+.tab-content {
+    margin-left: 150px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    padding: 0 20px;
+}
+
+table.dataTable thead th,
+table.dataTable thead td {
+    padding: 5px 18px !important;
+}
+
+button.dt-button, div.dt-button, a.dt-button, input.dt-button{
+    background-color: green !important;
+    color: white !important;
+}

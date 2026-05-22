@@ -1,0 +1,76 @@
+.dtlcommande_title {
+    padding: 7px 0;
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dtlcommande_title p {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.content-detail-commande {
+    background-color: white;
+}
+
+table.dataTable thead th,
+table.dataTable thead td {
+    padding: 5px 18px !important;
+}
+
+.content-detail-commande table {
+    height: auto;
+}
+
+.prixcommande {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 0;
+}
+
+.prixcommande input {
+    text-align: right;
+}
+
+.prixcommande .form-label {
+    float: right;
+}
+
+.form-label {
+    margin-bottom: 0.3rem !important;
+    margin-top: .5rem;
+}
+
+.prix1,
+.prix2,
+.prix3 {
+    padding: 20px 60px;
+    width: 100%;
+    background-color: #ecf0f3;
+    border-radius: 10px;
+}
+
+.btn-commande {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding: 10px;
+    margin-bottom: 25px;
+    background-color: white;
+}
+
+.content-detail form {
+    background-color: #ecf0f3;
+}
+
+.modal-header {
+    padding: 8px !important;
+}
+.qte2{
+    border: 2px solid #ffcc89 !important;
+}

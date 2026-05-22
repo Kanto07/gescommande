@@ -1,0 +1,19 @@
+.commande_title{
+  padding: 10px 16px;
+  margin-left: 200px;
+  background-color: #7a99dd;
+  color: white;
+  font-weight: bold;
+}
+.iconUpdate{
+  color: green;
+}
+.iconDelete{
+  color: red;
+}
+.iconUpdate,.iconDelete,.iconView{
+  width: 14px;
+}
+#tableCommande{
+  margin-top: 5px;
+}

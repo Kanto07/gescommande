@@ -1,0 +1,56 @@
+body{
+  font-size: 15px !important
+}
+.commande_title{
+  padding: 10px 16px;
+  margin-left: 150px;
+  background-color: #FF9D1C;
+  color: white;
+  font-weight: bold;
+}
+.dataTables_filter {
+  margin-bottom: 10px;
+}
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate,
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_processing,
+.dataTables_wrapper .dataTables_scroll,
+.dataTables_wrapper .dataTables_scrollBody {
+    font-size: 14px; 
+}
+.dataTables_wrapper{
+  margin-top: 5px;
+}
+/*table.dataTable thead th, 
+table.dataTable tbody td {
+    padding: 5px 8px !important; 
+}*/
+
+.iconTable{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.iconUpdate{
+  color: white;
+}
+.iconDelete{
+  color: white;
+}
+.iconUpdate,.iconDelete,.iconView{
+  font-size: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.dt-body-right {
+  text-align: right;
+}
+.form-label {
+  margin-top: 0 !important;
+}
+.facture{
+  font-size: 12px !important;
+}
+
